@@ -1,0 +1,30 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "my-ecotrack",
+          "appId": "1:1097349204245:android:cae64d4de120e05e11011c",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "my-ecotrack",
+          "configurations": {
+            "android": "1:1097349204245:android:cae64d4de120e05e11011c",
+            "ios": "1:1097349204245:ios:7c39a2a12cbb405c11011c",
+            "macos": "1:1097349204245:ios:7c39a2a12cbb405c11011c",
+            "web": "1:1097349204245:web:8f31b962da6d834511011c"
+          }
+        }
+      }
+    }
+  },
+  "firestore": {
+    "database": "(default)",
+    "location": "nam5",
+    "rules": "firestore.rules",
+    "indexes": "firestore.indexes.json"
+  }
+}
